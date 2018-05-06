@@ -16,10 +16,10 @@ A basic unit of the library. It includes:
 * Description: prefixed with `-`
 * Instructions: no prefix
 
-Normally the instruction is one line of code including the console applications path and 
-a list of arguments, but it also can be any line of code allowed in the Windows `.bat` file 
-as during execution the instructions are written in a temporary `.bat` file, which then is 
-executed by the Windows shell.
+Normally the instruction is one line of code consisting of the console applications path and 
+a list of arguments. However, it also can be any line of code allowed in the Windows `.bat` file 
+as during execution the instructions are written into a temporary `.bat` file, 
+which is executed by the Windows shell.
 
 #### Group
 
@@ -139,4 +139,3 @@ Edit the _Library_ text to add and modify _Commands_, _Groups_, and _Settings_.
 #### Guide
 
 A quick start guide to **InterShell**.
-
