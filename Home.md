@@ -16,7 +16,7 @@ A basic unit of the library. It includes:
 * Description: prefixed with `-`
 * Instructions: no prefix
 
-Normally an instruction is one line of code including the console applications path and 
+Normally the instruction is one line of code including the console applications path and 
 a list of arguments, but it also can be any line of code allowed in the Windows `.bat` file 
 as during execution the instructions are written in a temporary `.bat` file, which then is 
 executed by the Windows shell.
