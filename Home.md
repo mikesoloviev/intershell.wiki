@@ -2,7 +2,7 @@
 
 A GUI tool for organizing and executing console (or command-line) applications.
 
-It operates a library of commands to run the applications.
+It operates a library of commands to run the console applications.
 The library is a plain text file with minimalistic syntax,
 which is easy to read and edit.
 
