@@ -51,7 +51,6 @@ Usage example:
 
 ```
 echo test >> $OUT $ERR
-test <abc/> & <xyz>aa</xyz>
 ```
 
 #### Library
