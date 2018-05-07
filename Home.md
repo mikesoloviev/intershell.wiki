@@ -2,8 +2,8 @@
 
 A GUI tool for organizing and executing console (or command-line) applications.
 
-It operates a library of commands to run the console applications.
-The library is a plain text file with minimalist syntax,
+It operates a library of commands to run the applications.
+The library is a plain text file with minimalistic syntax,
 which is easy to read and edit.
 
 These are the main elements of the library.
@@ -16,10 +16,10 @@ A basic unit of the library. It includes:
 * Description: prefixed with `-`
 * Instructions: no prefix
 
-Normally the instruction is one line of code consisting of the console applications path and 
-a list of arguments. However, it also can be any line of code allowed in the Windows `.bat` file 
-as during execution the instructions are written into a temporary `.bat` file, 
-which is executed by the Windows shell.
+Normally an instruction is one line of code including the console applications path and 
+a list of arguments, but it also can be any line of code allowed in the Windows `.bat` file 
+as during execution the instructions are written in a temporary `.bat` file, which then is 
+executed by the Windows shell.
 
 #### Group
 
@@ -75,8 +75,8 @@ sql-script = migrate.sql
 - Installs EF Core libraries
 
 cd $project-folder
-dotnet add package Microsoft.EntityFrameworkCore.Tools >> $OUT $ERR
-dotnet add package Pomelo.EntityFrameworkCore.MySql >> $OUT $ERR
+dotnet add package Microsoft.EntityFrameworkCore.Tools
+dotnet add package Pomelo.EntityFrameworkCore.MySql
 
 * scaffold
 - Autogenerates the EF classes from the database tables
@@ -87,7 +87,7 @@ dotnet ef dbcontext scaffold $connection-ef Pomelo.EntityFrameworkCore.MySql
 * migrate
 - Runs the data migration SQL script
 
-$mysqlsh $connection-sh --file=$data-folder\$sql-script
+$mysqlsh $connection-sh --file=$data-folder\$sql-script >> $OUT $ERR
 ```
 
 ***
